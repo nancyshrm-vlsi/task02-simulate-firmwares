@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal read and state logic (practice-data.csv),"24 rows simulated, 13 ALARM states, 13 transitions, 0 rejected","24 rows simulated, 13 ALARM states, 13 transitions, 0 rejected",PASS,data/working/simulator_output.csv
+T02,"Empty input (header only, synthetic)",Rejected with 'no data rows'; nothing simulated,rejected: no data rows,PASS,data/synthetic/empty_input.csv
+T03,"Constraint violation (synthetic: bad status, bad sensor, negative value)",Lines 2 and 3 rejected; 0 rows simulated,"2 row(s) rejected at lines [2, 3]; 0 simulated",PASS,data/synthetic/constraint_violation.csv
